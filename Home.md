@@ -1,6 +1,6 @@
 # Welcome to the CPPServer wiki!
 
-We use this page as a guide to existing documentation resources in the cppserver-docs repository.
+We use this page as a guide to existing documentation resources in the [cppserver-docs](https://github.com/cppservergit/cppserver-docs) repository.
 
 ## Resources:
 
@@ -21,4 +21,4 @@ We use this page as a guide to existing documentation resources in the cppserver
 
 ## Stay in touch
 
-[LinkedIn](https://www.linkedin.com/in/martincordova/)
+[LinkedIn](https://www.linkedin.com/in/martincordova/) - cppserver@martincordova.com
