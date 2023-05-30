@@ -15,6 +15,7 @@ We use this page as a guide to existing documentation resources in the [cppserve
 * [JSON response structure specification](https://github.com/cppservergit/cppserver-docs/blob/main/json_response_spec.pdf)
 * [CPPServer Security model](https://github.com/cppservergit/cppserver-docs/blob/main/security-model.md)
 * [CPPServer Technical Overview](https://github.com/cppservergit/cppserver-docs/blob/main/tech-overview.md)
+* [How to create a microservice with JSON](https://github.com/cppservergit/cppserver-docs/blob/main/json-api-config.md)
 
 ### Repos
 * [DockerHub repository](https://hub.docker.com/r/cppserver/pgsql)
