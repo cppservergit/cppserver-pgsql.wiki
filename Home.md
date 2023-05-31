@@ -7,6 +7,7 @@ We use this page as a guide to existing documentation resources in the [cppserve
 ### Kubernetes
 * [Quickstart tutorial in 10 minutes with Kubernetes](https://github.com/cppservergit/cppserver-docs/blob/main/quickstart.md)
 * [Administrative Tasks with MicroK8s and CPPServer](https://github.com/cppservergit/cppserver-docs/blob/main/admin-tasks.md)
+* [Architecture and deployment options on Kubernetes](https://github.com/cppservergit/cppserver-docs/blob/main/architecture.md)
 * [Automatic Kubernetes-native security check with Trivy and MicroK8s](https://github.com/cppservergit/cppserver-docs/blob/main/security-check.md)
 * [Apply NetworkPolicy with CPPServer and MicroK8s clusters](https://github.com/cppservergit/cppserver-docs/blob/main/networkpolicy.md)
 
