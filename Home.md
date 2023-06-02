@@ -10,6 +10,7 @@ We use this page as a guide to existing documentation resources in the [cppserve
 * [Architecture and deployment options on Kubernetes](https://github.com/cppservergit/cppserver-docs/blob/main/architecture.md)
 * [Automatic Kubernetes-native security check with Trivy and MicroK8s](https://github.com/cppservergit/cppserver-docs/blob/main/security-check.md)
 * [Apply NetworkPolicy with CPPServer and MicroK8s clusters](https://github.com/cppservergit/cppserver-docs/blob/main/networkpolicy.md)
+* [Observability with Grafana stack](https://github.com/cppservergit/cppserver-docs/blob/main/observability.md)
 
 ### Foundation
 * [Anatomy of a C++ microservice - What is CPPServer?](https://github.com/cppservergit/cppserver-docs/blob/main/microservice-anatomy.pdf)
